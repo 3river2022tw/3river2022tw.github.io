@@ -1,42 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3200 260" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 260" preserveAspectRatio="none" fill="none" role="img" aria-label="Kaohsiung skyline continuous contour">
   <path d="M0 228
-       H26 V201 H70 V228
-       H96 V172 H148 V228
-       H177 V190 H225 V228
-       H250 V145 H310 V228
-       H336 V185 H382 V228
-       H410 V91 L430 80 H488 L505 91 V228
-       H536 V167 H585 V228
-       H610 V199 H665 V228
-       H690 V133 L710 112 H758 L778 133 V228
-       H805 V182 H850 V228
-       H880 V61 L902 49 L910 23 L918 49 L940 61 V228
-       H965 V166 H1018 V228
-       H1046 V195 H1094 V228
-       H1120 V151 H1182 V228
-       H1210 V184 H1258 V228
-       H1286 V112 L1305 100 H1354 L1372 112 V228
-       H1400 V188 H1448 V228
-       H1476 V204 H1524 V228
-       H1550 V178 H1600 V228" stroke="#2D4D38" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
-  <path d="M0 228
-       H26 V201 H70 V228
-       H96 V172 H148 V228
-       H177 V190 H225 V228
-       H250 V145 H310 V228
-       H336 V185 H382 V228
-       H410 V91 L430 80 H488 L505 91 V228
-       H536 V167 H585 V228
-       H610 V199 H665 V228
-       H690 V133 L710 112 H758 L778 133 V228
-       H805 V182 H850 V228
-       H880 V61 L902 49 L910 23 L918 49 L940 61 V228
-       H965 V166 H1018 V228
-       H1046 V195 H1094 V228
-       H1120 V151 H1182 V228
-       H1210 V184 H1258 V228
-       H1286 V112 L1305 100 H1354 L1372 112 V228
-       H1400 V188 H1448 V228
-       H1476 V204 H1524 V228
-       H1550 V178 H1600 V228" transform="translate(1600 0)" stroke="#2D4D38" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  H26 V201 H70 V228
+  H96 V172 H148 V228
+  H177 V190 H225 V228
+  H250 V145 H310 V228
+  H336 V185 H382 V228
+  H410 V91 L430 80 H488 L505 91 V228
+  H536 V167 H585 V228
+  H610 V199 H665 V228
+  H690 V133 L710 112 H758 L778 133 V228
+  H805 V182 H850 V228
+  H880 V61 L902 49 L910 23 L918 49 L940 61 V228
+  H965 V166 H1018 V228
+  H1046 V195 H1094 V228
+  H1120 V151 H1182 V228
+  H1210 V184 H1258 V228
+  H1286 V112 L1305 100 H1354 L1372 112 V228
+  H1400 V188 H1448 V228
+  H1476 V204 H1524 V228
+  H1550 V178 H1600 V228" stroke="#2D4D38" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
 </svg>
